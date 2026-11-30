@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 03:08:31 +0000</lastBuildDate>
-    <item>
-      <title>Building always-on agents</title>
-      <link>https://claude.com/resources/articles/building-always-on-agents</link>
-      <description>Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/building-always-on-agents</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 23:38:32 +0000</lastBuildDate>
     <item>
       <title>Linked billing on the Claude Platform</title>
       <link>https://claude.com/resources/articles/linked-billing-on-claude-platform</link>
@@ -33,12 +26,6 @@
       <link>https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</link>
       <description>How security and technical leaders can understand and bound risk as they scale Claude Code</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zero data retention with Enterprise Frontier Safeguards is now in beta</title>
-      <link>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</link>
-      <guid isPermaLink="true">https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -62,11 +49,24 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Your apps can now open in Claude, and Claude can work in them</title>
-      <link>https://claude.com/resources/articles/interactive-connectors-full-tool</link>
-      <description>Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/interactive-connectors-full-tool</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud</title>
+      <link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
+      <description>Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude projects are now in beta on Team and Enterprise plans</title>
+      <link>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</link>
+      <description>Start one conversation, and Claude runs the work in parallel threads.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Zero data retention with Enterprise Frontier Safeguards is now in beta</title>
+      <link>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
