@@ -7,7 +7,31 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:29:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:53:19 +0000</lastBuildDate>
+    <item>
+      <title>A General Language Assistant as a Laboratory for Alignment</title>
+      <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</guid>
+      <pubDate>Wed, 01 Dec 2021 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback</title>
+      <link>https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback</guid>
+      <pubDate>Tue, 12 Apr 2022 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Studying large language model generalization with influence functions</title>
+      <link>https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions</guid>
+      <pubDate>Tue, 08 Aug 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Specific versus general principles for Constitutional AI</title>
+      <link>https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai</guid>
+      <pubDate>Tue, 24 Oct 2023 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic partners with Menlo Ventures to launch Anthology Fund</title>
       <link>https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund</link>
@@ -37,6 +61,12 @@
       <link>https://www.anthropic.com/news/introducing-the-anthropic-economic-advisory-council</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/introducing-the-anthropic-economic-advisory-council</guid>
       <pubDate>Mon, 28 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Confidential Inference via Trusted Virtual Machines</title>
+      <link>https://www.anthropic.com/research/confidential-inference-trusted-vms</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/confidential-inference-trusted-vms</guid>
+      <pubDate>Wed, 18 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing the Anthropic Economic Futures Program</title>
@@ -117,16 +147,16 @@
       <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic confidentially submits draft S-1 to the SEC</title>
-      <link>https://www.anthropic.com/news/confidential-draft-s1-sec</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/confidential-draft-s1-sec</guid>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <title>Measuring LLMs’ ability to develop exploits</title>
+      <link>https://www.anthropic.com/research/exploit-evals</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/exploit-evals</guid>
+      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing Claude Corps</title>
-      <link>https://www.anthropic.com/news/claude-corps</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-corps</guid>
-      <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
+      <title>Expanding Project Glasswing</title>
+      <link>https://www.anthropic.com/news/expanding-project-glasswing</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/expanding-project-glasswing</guid>
+      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Project Fetch: Phase two</title>
@@ -141,10 +171,10 @@
       <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Ben Bernanke appointed to Anthropic’s Long-Term Benefit Trust</title>
-      <link>https://www.anthropic.com/news/ben-bernanke</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/ben-bernanke</guid>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
+      <title>Redeploying Fable 5</title>
+      <link>https://www.anthropic.com/news/redeploying-fable-5</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/redeploying-fable-5</guid>
+      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Apply for Anthropic’s AI for Science rare disease research grants</title>
@@ -223,24 +253,6 @@
       <link>https://www.anthropic.com/research/early-progress-drug-development</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/early-progress-drug-development</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic launches roadshow for proposed initial public offering</title>
-      <link>https://www.anthropic.com/news/roadshow-launch</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/roadshow-launch</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic prices initial public offering</title>
-      <link>https://www.anthropic.com/news/anthropic-prices-initial-public-offering</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-prices-initial-public-offering</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>
-      <link>https://www.anthropic.com/news/ipo-close</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/ipo-close</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
