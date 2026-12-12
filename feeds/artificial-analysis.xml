@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:45:27 +0000</lastBuildDate>
-    <item>
-      <title>OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol</title>
-      <link>https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol</link>
-      <guid isPermaLink="true">https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google continues to accelerate its release cadence with Gemini 4 Neon</title>
-      <link>https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain</link>
-      <guid isPermaLink="true">https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 06:43:18 +0000</lastBuildDate>
     <item>
       <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformer</title>
       <link>https://artificialanalysis.ai/articles/inkling-2-mini</link>
@@ -79,6 +67,18 @@
       <link>https://artificialanalysis.ai/articles/artificial-analysis-diarization-index</link>
       <guid isPermaLink="true">https://artificialanalysis.ai/articles/artificial-analysis-diarization-index</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task</title>
+      <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+      <guid isPermaLink="true">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Evaluating a Beam 2.0 Pre-RL Checkpoint</title>
+      <link>https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</link>
+      <guid isPermaLink="true">https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
