@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:43:18 +0000</lastBuildDate>
-    <item>
-      <title>Thinking Machines has released Inkling 2 Mini, an open weights looped transformer</title>
-      <link>https://artificialanalysis.ai/articles/inkling-2-mini</link>
-      <guid isPermaLink="true">https://artificialanalysis.ai/articles/inkling-2-mini</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 03:59:48 +0000</lastBuildDate>
     <item>
       <title>Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1</title>
       <link>https://artificialanalysis.ai/articles/aa-robotics-sim</link>
@@ -79,6 +73,12 @@
       <link>https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</link>
       <guid isPermaLink="true">https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agents get most of a banker's model right, but rarely everything that matters</title>
+      <link>https://artificialanalysis.ai/articles/atlas-finance-aa</link>
+      <guid isPermaLink="true">https://artificialanalysis.ai/articles/atlas-finance-aa</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
