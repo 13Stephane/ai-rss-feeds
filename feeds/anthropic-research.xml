@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:40:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:51:25 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -147,15 +147,15 @@
       <pubDate>Mon, 23 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Harness design for long-running application development</title>
-      <link>https://www.anthropic.com/research/harness-design-long-running-apps</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/harness-design-long-running-apps</guid>
-      <pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Anthropic Economic Index report: Learning curves</title>
       <link>https://www.anthropic.com/research/economic-index-march-2026-report</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/economic-index-march-2026-report</guid>
+      <pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Harness design for long-running application development</title>
+      <link>https://www.anthropic.com/research/harness-design-long-running-apps</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/harness-design-long-running-apps</guid>
       <pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -255,15 +255,15 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How employment is changing at Anthropic</title>
-      <link>https://www.anthropic.com/research/employment-at-anthropic</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/employment-at-anthropic</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Designing more efficient quantum circuits with Claude</title>
       <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How employment is changing at Anthropic</title>
+      <link>https://www.anthropic.com/research/employment-at-anthropic</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/employment-at-anthropic</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -307,13 +307,13 @@
     <item>
       <title>Investigating vault particles with Claude</title>
       <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
+      <description>We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>AI for scientific discovery: How researchers use Claude</title>
       <link>https://www.anthropic.com/research/how-researchers-use-claude</link>
-      <description>We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/how-researchers-use-claude</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -381,7 +381,6 @@
     <item>
       <title>Wellbeing and AI use: A study of 2,000 Claude users</title>
       <link>https://www.anthropic.com/research/wellbeing-ai-use</link>
-      <description>We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/wellbeing-ai-use</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -409,12 +408,14 @@
     <item>
       <title>A new dwarf planet, hidden in public data</title>
       <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
+      <description>Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The political economy of multi-agent governance</title>
       <link>https://www.anthropic.com/research/multi-agent-governance</link>
+      <description>How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/multi-agent-governance</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>

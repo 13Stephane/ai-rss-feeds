@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:51:24 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -25,6 +25,12 @@
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/partnering-with-scale</guid>
       <pubDate>Wed, 26 Apr 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Charting a path to AI accountability</title>
+      <link>https://www.anthropic.com/news/charting-a-path-to-ai-accountability</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/charting-a-path-to-ai-accountability</guid>
+      <pubDate>Tue, 13 Jun 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Studying large language model generalization with influence functions</title>
@@ -81,6 +87,12 @@
       <pubDate>Fri, 28 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Anthropic’s response to Governor Newsom’s AI working group draft report</title>
+      <link>https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report</guid>
+      <pubDate>Wed, 19 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Claude Code: Best practices for agentic coding</title>
       <link>https://www.anthropic.com/research/claude-code-best-practices</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/claude-code-best-practices</guid>
@@ -121,6 +133,12 @@
       <link>https://www.anthropic.com/news/introducing-the-anthropic-economic-futures-program</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/introducing-the-anthropic-economic-futures-program</guid>
       <pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The need for transparency in Frontier AI</title>
+      <link>https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai</guid>
+      <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Claude Opus 4.1</title>
@@ -183,22 +201,10 @@
       <pubDate>Wed, 21 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The first AI-planned drive on Mars</title>
-      <link>https://www.anthropic.com/features/claude-on-mars</link>
-      <guid isPermaLink="true">https://www.anthropic.com/features/claude-on-mars</guid>
-      <pubDate>Sat, 24 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Anthropic partners with the UK Government to bring AI assistance to GOV.UK services</title>
       <link>https://www.anthropic.com/news/gov-UK-partnership</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/gov-UK-partnership</guid>
       <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic partners with Allen Institute and Howard Hughes Medical Institute to accelerate scientific discovery</title>
-      <link>https://www.anthropic.com/news/anthropic-partners-with-allen-institute-and-howard-hughes-medical-institute</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-partners-with-allen-institute-and-howard-hughes-medical-institute</guid>
-      <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Building a C compiler with a team of parallel Claudes</title>
@@ -285,15 +291,15 @@
       <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Measuring LLMs’ ability to develop exploits</title>
-      <link>https://www.anthropic.com/research/exploit-evals</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/exploit-evals</guid>
-      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Project Glasswing: An initial update</title>
       <link>https://www.anthropic.com/news/glasswing-initial-update</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/glasswing-initial-update</guid>
+      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Measuring LLMs’ ability to develop exploits</title>
+      <link>https://www.anthropic.com/research/exploit-evals</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/exploit-evals</guid>
       <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -485,18 +491,6 @@
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Designing more efficient quantum circuits with Claude</title>
-      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude reveals ECDSA curve origins</title>
-      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/ecdsa-curve-origins</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Working at the frontier shapes expectations for the future</title>
       <link>https://www.anthropic.com/research/expectations-for-the-future</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/expectations-for-the-future</guid>
@@ -512,6 +506,18 @@
       <title>The AI expectations gap</title>
       <link>https://www.anthropic.com/research/ai-expectations-gap</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/ai-expectations-gap</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Designing more efficient quantum circuits with Claude</title>
+      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude reveals ECDSA curve origins</title>
+      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/ecdsa-curve-origins</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
