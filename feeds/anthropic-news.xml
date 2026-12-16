@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:59:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:40:35 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -39,22 +39,10 @@
       <pubDate>Tue, 24 Oct 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Reflections on our Responsible Scaling Policy</title>
-      <link>https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy</guid>
-      <pubDate>Mon, 20 May 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Anthropic partners with Menlo Ventures to launch Anthology Fund</title>
       <link>https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund</guid>
       <pubDate>Wed, 17 Jul 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Expanding our model safety bug bounty program</title>
-      <link>https://www.anthropic.com/news/model-safety-bug-bounty</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/model-safety-bug-bounty</guid>
-      <pubDate>Thu, 08 Aug 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>U.S. elections readiness</title>
@@ -91,12 +79,6 @@
       <link>https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam</guid>
       <pubDate>Fri, 28 Feb 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Progress from our Frontier Red Team</title>
-      <link>https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team</guid>
-      <pubDate>Wed, 19 Mar 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Claude Code: Best practices for agentic coding</title>
@@ -303,15 +285,15 @@
       <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Project Glasswing: An initial update</title>
-      <link>https://www.anthropic.com/news/glasswing-initial-update</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/glasswing-initial-update</guid>
-      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Measuring LLMs’ ability to develop exploits</title>
       <link>https://www.anthropic.com/research/exploit-evals</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/exploit-evals</guid>
+      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Project Glasswing: An initial update</title>
+      <link>https://www.anthropic.com/news/glasswing-initial-update</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/glasswing-initial-update</guid>
       <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -331,18 +313,6 @@
       <link>https://www.anthropic.com/news/expanding-project-glasswing</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/expanding-project-glasswing</guid>
       <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing the Services Track and Partner Hub of the Claude Partner Network</title>
-      <link>https://www.anthropic.com/news/services-track-partner-hub</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/services-track-partner-hub</guid>
-      <pubDate>Wed, 03 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>DXC will integrate Claude into the systems banks, airlines, and other regulated industries rely on</title>
-      <link>https://www.anthropic.com/news/dxc-anthropic-alliance</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/dxc-anthropic-alliance</guid>
-      <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Claude Corps</title>
@@ -399,12 +369,6 @@
       <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Cognizant and Anthropic expand their partnership to bring Claude to enterprise clients</title>
-      <link>https://www.anthropic.com/news/cognizant-anthropic</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/cognizant-anthropic</guid>
-      <pubDate>Mon, 27 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Investigating three real-world incidents in our cybersecurity evaluations</title>
       <link>https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals</guid>
@@ -451,20 +415,6 @@
       <link>https://www.anthropic.com/research/project-swap</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/project-swap</guid>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap</title>
-      <link>https://www.anthropic.com/news/claude-frontier-academy</link>
-      <description>Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-frontier-academy</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Expanding the Cyber Verification Program</title>
-      <link>https://www.anthropic.com/news/cyber-verification-program</link>
-      <description>We’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/cyber-verification-program</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Claude Haiku 5.5</title>
@@ -535,6 +485,18 @@
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Designing more efficient quantum circuits with Claude</title>
+      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude reveals ECDSA curve origins</title>
+      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/ecdsa-curve-origins</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Working at the frontier shapes expectations for the future</title>
       <link>https://www.anthropic.com/research/expectations-for-the-future</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/expectations-for-the-future</guid>
@@ -550,18 +512,6 @@
       <title>The AI expectations gap</title>
       <link>https://www.anthropic.com/research/ai-expectations-gap</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/ai-expectations-gap</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Designing more efficient quantum circuits with Claude</title>
-      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude reveals ECDSA curve origins</title>
-      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/ecdsa-curve-origins</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -616,12 +566,6 @@
       <description>Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/s1-sec</guid>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Discovering and exploiting vulnerabilities in critical, real-world software with Claude</title>
-      <link>https://www.anthropic.com/research/discovering-vulnerabilities-with-claude</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/discovering-vulnerabilities-with-claude</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Expanding our partnership with GSA to bring Claude to all levels of government</title>
@@ -707,6 +651,20 @@
       <description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+      <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+      <description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
+      <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+      <description>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
