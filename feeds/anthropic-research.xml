@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:36:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:01:07 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -219,6 +219,12 @@
       <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>How Claude is uplifting biomolecular modeling</title>
+      <link>https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling</guid>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Claude discovers a novel enzyme system with CRISPR-like repeats</title>
       <link>https://www.anthropic.com/research/claude-discovers-novel-enzyme-system</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/claude-discovers-novel-enzyme-system</guid>
@@ -301,7 +307,6 @@
     <item>
       <title>Investigating vault particles with Claude</title>
       <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
-      <description>We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -321,7 +326,6 @@
     <item>
       <title>Teaching AI to build scientific models</title>
       <link>https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</link>
-      <description>In this guest post, Jakob Macke, Daniel Gedon, and Stefan Wahl discuss how AI is starting to change the scientific modeling process, from construction to interpretation.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
