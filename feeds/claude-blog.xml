@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:54:12 +0000</lastBuildDate>
-    <item>
-      <title>Giving defenders the advantage in the AI transition</title>
-      <link>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</link>
-      <description>Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 02:44:52 +0000</lastBuildDate>
     <item>
       <title>Make your own phone widgets with Claude</title>
       <link>https://claude.com/resources/articles/make-widgets</link>
@@ -23,11 +16,87 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>JPMorganChase expands Claude Code to more employees across the firm</title>
+      <link>https://claude.com/resources/articles/jpmorganchase-expands-claude-code</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/jpmorganchase-expands-claude-code</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>J.Crew brings its signature approach to styling to life with Claude</title>
+      <link>https://claude.com/resources/articles/j-crew-style-advisor-with-claude</link>
+      <description>J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/j-crew-style-advisor-with-claude</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>New ways to build with Claude on AWS</title>
+      <link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
+      <description>Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Understanding the business value of Claude Code</title>
+      <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
+      <description>We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases</title>
+      <link>https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</link>
+      <description>Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</guid>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Block orchestrates Claude Fable across thousands of pull requests</title>
+      <link>https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests</link>
+      <description>Bradley Axen, Head of AI Capabilities at Block, on how his team evaluates new large language models, how Claude Fable 5 orchestrates company-wide code migrations, and why safeguards are a critical part of deploying frontier intelligence responsibly, at scale.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Uber's CISO on building an insider threat program for AI</title>
+      <link>https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai</link>
+      <description>Uber's CISO, Philip Martin, on the importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Enterprise Frontier Safeguards.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Building agents: When to fold subagents into your main agent loop</title>
+      <link>https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop</link>
+      <description>When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>KPMG's Todd Lohr on AI when your data is also your clients' data</title>
+      <link>https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data</link>
+      <description>Todd Lohr, KPMG US Vice Chair and Head of Client Technology &amp; Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Giving defenders the advantage in the AI transition</title>
+      <link>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</link>
+      <description>Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Don't let infrastructure slow down your agent build</title>
       <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
       <description>Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How the Claude Code team uses Artifacts</title>
+      <link>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</link>
+      <description>Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing a model router for Claude Enterprise</title>
@@ -60,13 +129,6 @@
       <link>https://claude.com/resources/articles/connect-plugins-with-claude-account</link>
       <description>Developers can now add Claude as a sign in option for their plugin. Available today in beta.</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/connect-plugins-with-claude-account</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How the Claude Code team uses Artifacts</title>
-      <link>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</link>
-      <description>Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

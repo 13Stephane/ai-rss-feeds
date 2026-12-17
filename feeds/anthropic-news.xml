@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:54:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:44:53 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -357,12 +357,6 @@
       <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing Claude for Teachers</title>
-      <link>https://www.anthropic.com/news/claude-for-teachers</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-for-teachers</guid>
-      <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Apply for Anthropic’s AI for Science rare disease research grants</title>
       <link>https://www.anthropic.com/news/rare-disease-research-grants</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/rare-disease-research-grants</guid>
@@ -379,6 +373,18 @@
       <link>https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals</guid>
       <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tetsuwan Scientific: Using MHS to run qPCRs to profile local pollution</title>
+      <link>https://www.anthropic.com/physical-ai/tetsuwan-scientific</link>
+      <guid isPermaLink="true">https://www.anthropic.com/physical-ai/tetsuwan-scientific</guid>
+      <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Genentech: Implementing MHS for lab automation</title>
+      <link>https://www.anthropic.com/physical-ai/genentech</link>
+      <guid isPermaLink="true">https://www.anthropic.com/physical-ai/genentech</guid>
+      <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Previewing the Model Hardware Standard</title>
