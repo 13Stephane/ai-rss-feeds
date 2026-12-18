@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:01:05 +0000</lastBuildDate>
-    <item>
-      <title>J.Crew brings its signature approach to styling to life with Claude</title>
-      <link>https://claude.com/resources/articles/j-crew-style-advisor-with-claude</link>
-      <description>J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/j-crew-style-advisor-with-claude</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 20:46:16 +0000</lastBuildDate>
     <item>
       <title>New ways to build with Claude on AWS</title>
       <link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
@@ -43,18 +36,18 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
+      <link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
+      <description>Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/morgan-stanley-works-with-claude</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Understanding the business value of Claude Code</title>
       <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
       <description>We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases</title>
-      <link>https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</link>
-      <description>Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How Block orchestrates Claude Fable across thousands of pull requests</title>
@@ -85,11 +78,11 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Don't let infrastructure slow down your agent build</title>
-      <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
-      <description>Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Salesforce’s Meir Amiel on why safeguards belong in architecture</title>
+      <link>https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</link>
+      <description>Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How the Claude Code team uses Artifacts</title>
@@ -133,17 +126,24 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Talk instead of type with Claude in more apps and languages</title>
+      <link>https://claude.com/resources/articles/talk-instead-of-type</link>
+      <description>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/talk-instead-of-type</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</title>
       <link>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Talk instead of type with Claude in more apps and languages</title>
-      <link>https://claude.com/resources/articles/talk-instead-of-type</link>
-      <description>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/talk-instead-of-type</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Seven security projects for defenders to start now</title>
+      <link>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</link>
+      <description>Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/seven-security-projects-defenders-start-now</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
