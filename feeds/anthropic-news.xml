@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:37:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:54:22 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -57,6 +57,12 @@
       <pubDate>Tue, 08 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Announcing our updated Responsible Scaling Policy</title>
+      <link>https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy</guid>
+      <pubDate>Tue, 15 Oct 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Anthropic signs MOU with UK Government to explore how AI can transform UK public services</title>
       <link>https://www.anthropic.com/news/mou-uk-government</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/mou-uk-government</guid>
@@ -97,6 +103,12 @@
       <link>https://www.anthropic.com/news/ai-for-science-program</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/ai-for-science-program</guid>
       <pubDate>Mon, 05 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Activating AI Safety Level 3 protections</title>
+      <link>https://www.anthropic.com/news/activating-asl3-protections</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/activating-asl3-protections</guid>
+      <pubDate>Thu, 22 May 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Reed Hastings appointed to Anthropic’s board of directors</title>
@@ -207,6 +219,12 @@
       <pubDate>Mon, 23 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Anthropic’s Responsible Scaling Policy: Version 3.0</title>
+      <link>https://www.anthropic.com/news/responsible-scaling-policy-v3</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/responsible-scaling-policy-v3</guid>
+      <pubDate>Tue, 24 Feb 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Anthropic invests $100 million into the Claude Partner Network</title>
       <link>https://www.anthropic.com/news/claude-partner-network</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/claude-partner-network</guid>
@@ -255,15 +273,15 @@
       <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Measuring LLMs’ ability to develop exploits</title>
-      <link>https://www.anthropic.com/research/exploit-evals</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/exploit-evals</guid>
-      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Project Glasswing: An initial update</title>
       <link>https://www.anthropic.com/news/glasswing-initial-update</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/glasswing-initial-update</guid>
+      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Measuring LLMs’ ability to develop exploits</title>
+      <link>https://www.anthropic.com/research/exploit-evals</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/exploit-evals</guid>
       <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -363,6 +381,12 @@
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Measuring tactical intelligence targeting and conventional weapons capabilities of AI models</title>
+      <link>https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities</guid>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Introducing Claude Mythos and Fable 5.1</title>
       <link>https://www.anthropic.com/claude-fable-and-mythos-5-1</link>
       <guid isPermaLink="true">https://www.anthropic.com/claude-fable-and-mythos-5-1</guid>
@@ -391,13 +415,6 @@
       <link>https://www.anthropic.com/research/project-swap</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/project-swap</guid>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 Usage Policy update</title>
-      <link>https://www.anthropic.com/news/2026-usage-policy-update</link>
-      <description>We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/2026-usage-policy-update</guid>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing the Anthropic Cyber Mission</title>
@@ -447,18 +464,6 @@
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Designing more efficient quantum circuits with Claude</title>
-      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude reveals ECDSA curve origins</title>
-      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/ecdsa-curve-origins</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Working at the frontier shapes expectations for the future</title>
       <link>https://www.anthropic.com/research/expectations-for-the-future</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/expectations-for-the-future</guid>
@@ -474,6 +479,18 @@
       <title>The AI expectations gap</title>
       <link>https://www.anthropic.com/research/ai-expectations-gap</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/ai-expectations-gap</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Designing more efficient quantum circuits with Claude</title>
+      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude reveals ECDSA curve origins</title>
+      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/ecdsa-curve-origins</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -641,6 +658,13 @@
       <description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
       <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
