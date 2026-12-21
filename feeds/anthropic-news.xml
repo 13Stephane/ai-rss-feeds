@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:48:42 +0000</lastBuildDate>
-    <item>
-      <title>A General Language Assistant as a Laboratory for Alignment</title>
-      <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</guid>
-      <pubDate>Wed, 01 Dec 2021 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback</title>
-      <link>https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback</guid>
-      <pubDate>Tue, 12 Apr 2022 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 19:55:32 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -33,22 +21,16 @@
       <pubDate>Tue, 13 Jun 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Studying large language model generalization with influence functions</title>
-      <link>https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions</guid>
-      <pubDate>Tue, 08 Aug 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Specific versus general principles for Constitutional AI</title>
-      <link>https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai</guid>
-      <pubDate>Tue, 24 Oct 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Anthropic partners with Menlo Ventures to launch Anthology Fund</title>
       <link>https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund</guid>
       <pubDate>Wed, 17 Jul 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Salesforce teams up with Anthropic to enhance Einstein capabilities with Claude</title>
+      <link>https://www.anthropic.com/news/salesforce-partnership</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/salesforce-partnership</guid>
+      <pubDate>Tue, 03 Sep 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>U.S. elections readiness</title>
@@ -61,6 +43,12 @@
       <link>https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy</guid>
       <pubDate>Tue, 15 Oct 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sabotage evaluations for frontier models</title>
+      <link>https://www.anthropic.com/research/sabotage-evaluations</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/sabotage-evaluations</guid>
+      <pubDate>Fri, 18 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic signs MOU with UK Government to explore how AI can transform UK public services</title>
@@ -111,6 +99,12 @@
       <pubDate>Thu, 22 May 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Introducing Claude 4</title>
+      <link>https://www.anthropic.com/news/claude-4</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/claude-4</guid>
+      <pubDate>Thu, 22 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Reed Hastings appointed to Anthropic’s board of directors</title>
       <link>https://www.anthropic.com/news/reed-hastings</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/reed-hastings</guid>
@@ -133,6 +127,12 @@
       <link>https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai</guid>
       <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Detailed cyber evaluations of Claude 4</title>
+      <link>https://www.anthropic.com/research/claude-4-cyber</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/claude-4-cyber</guid>
+      <pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Offering expanded Claude access across all three branches of the U.S. government</title>
@@ -417,13 +417,6 @@
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing the Anthropic Cyber Mission</title>
-      <link>https://www.anthropic.com/news/anthropic-cyber-mission</link>
-      <description>We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-cyber-mission</guid>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Investigating unintended model actions in our evaluations and internal use</title>
       <link>https://www.anthropic.com/research/investigating-unintended-model-actions</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/investigating-unintended-model-actions</guid>
@@ -432,7 +425,6 @@
     <item>
       <title>Strengthening our defenses against distillation attacks</title>
       <link>https://www.anthropic.com/news/distillation-defenses</link>
-      <description>Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/distillation-defenses</guid>
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -464,6 +456,18 @@
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Designing more efficient quantum circuits with Claude</title>
+      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude reveals ECDSA curve origins</title>
+      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/ecdsa-curve-origins</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Working at the frontier shapes expectations for the future</title>
       <link>https://www.anthropic.com/research/expectations-for-the-future</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/expectations-for-the-future</guid>
@@ -482,29 +486,11 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Designing more efficient quantum circuits with Claude</title>
-      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude reveals ECDSA curve origins</title>
-      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/ecdsa-curve-origins</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Investing in the public benefit</title>
       <link>https://www.anthropic.com/news/public-benefit-fund</link>
       <description>We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/public-benefit-fund</guid>
       <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Using Claude to reduce the attack surface of code</title>
-      <link>https://www.anthropic.com/research/attack-surface-reduction</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/attack-surface-reduction</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust</title>
@@ -665,6 +651,20 @@
       <description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Updating Claude’s constitution</title>
+      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+      <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
