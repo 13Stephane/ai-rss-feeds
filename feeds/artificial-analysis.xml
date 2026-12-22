@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:55:31 +0000</lastBuildDate>
-    <item>
-      <title>Evaluating a Beam 2.0 Pre-RL Checkpoint</title>
-      <link>https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</link>
-      <guid isPermaLink="true">https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Agents get most of a banker's model right, but rarely everything that matters</title>
-      <link>https://artificialanalysis.ai/articles/atlas-finance-aa</link>
-      <guid isPermaLink="true">https://artificialanalysis.ai/articles/atlas-finance-aa</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 03:28:37 +0000</lastBuildDate>
     <item>
       <title>NVIDIA's Nemotron 3.5 Decision lands on the open weights Decision Index frontier</title>
       <link>https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision</link>
@@ -75,9 +63,21 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work</title>
+      <link>https://artificialanalysis.ai/articles/kimi-k3-2-flash</link>
+      <guid isPermaLink="true">https://artificialanalysis.ai/articles/kimi-k3-2-flash</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>SubQ Savant 1.5 scores 51 on the Coding Agent Index</title>
       <link>https://artificialanalysis.ai/articles/subq-savant-1-5</link>
       <guid isPermaLink="true">https://artificialanalysis.ai/articles/subq-savant-1-5</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2</title>
+      <link>https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="true">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

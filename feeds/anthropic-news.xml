@@ -7,12 +7,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:55:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:28:36 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/partnering-with-scale</guid>
       <pubDate>Wed, 26 Apr 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude’s constitution</title>
+      <link>https://www.anthropic.com/news/claudes-constitution</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/claudes-constitution</guid>
+      <pubDate>Tue, 09 May 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Charting a path to AI accountability</title>
@@ -51,12 +57,6 @@
       <pubDate>Fri, 18 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic signs MOU with UK Government to explore how AI can transform UK public services</title>
-      <link>https://www.anthropic.com/news/mou-uk-government</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/mou-uk-government</guid>
-      <pubDate>Fri, 14 Feb 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Introducing Anthropic's Transparency Hub</title>
       <link>https://www.anthropic.com/news/introducing-anthropic-transparency-hub</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/introducing-anthropic-transparency-hub</guid>
@@ -67,6 +67,12 @@
       <link>https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report</guid>
       <pubDate>Wed, 19 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reasoning models don't always say what they think</title>
+      <link>https://www.anthropic.com/research/reasoning-models-dont-say-think</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/reasoning-models-dont-say-think</guid>
+      <pubDate>Thu, 03 Apr 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Claude Code: Best practices for agentic coding</title>
@@ -159,16 +165,10 @@
       <pubDate>Mon, 29 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic officially opens Tokyo office, signs Memorandum of Cooperation with the Japan AI Safety Institute</title>
-      <link>https://www.anthropic.com/news/opening-our-tokyo-office</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/opening-our-tokyo-office</guid>
-      <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic and Iceland announce one of the world’s first national AI education pilots</title>
-      <link>https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots</guid>
-      <pubDate>Tue, 04 Nov 2025 00:00:00 +0000</pubDate>
+      <title>From shortcuts to sabotage: Natural emergent misalignment from reward hacking</title>
+      <link>https://www.anthropic.com/research/emergent-misalignment-reward-hacking</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/emergent-misalignment-reward-hacking</guid>
+      <pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Donating the Model Context Protocol and establishing the Agentic AI Foundation</title>
@@ -183,10 +183,16 @@
       <pubDate>Wed, 21 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic partners with the UK Government to bring AI assistance to GOV.UK services</title>
-      <link>https://www.anthropic.com/news/gov-UK-partnership</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/gov-UK-partnership</guid>
-      <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
+      <title>Claude's Constitution</title>
+      <link>https://www.anthropic.com/constitution</link>
+      <guid isPermaLink="true">https://www.anthropic.com/constitution</guid>
+      <pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude's new constitution</title>
+      <link>https://www.anthropic.com/news/claude-new-constitution</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/claude-new-constitution</guid>
+      <pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Building a C compiler with a team of parallel Claudes</title>
@@ -259,6 +265,12 @@
       <link>https://www.anthropic.com/news/enterprise-ai-services-company</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/enterprise-ai-services-company</guid>
       <pubDate>Mon, 04 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Teaching Claude why</title>
+      <link>https://www.anthropic.com/research/teaching-claude-why</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/teaching-claude-why</guid>
+      <pubDate>Fri, 08 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Claude for Small Business</title>
@@ -369,10 +381,10 @@
       <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Improving our alignment and security efforts</title>
-      <link>https://www.anthropic.com/news/improving-alignment-security-efforts</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/improving-alignment-security-efforts</guid>
-      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <title>An alignment assessment of recent cybersecurity incidents</title>
+      <link>https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Detecting and countering misuse of AI: September 2026</title>
@@ -433,13 +445,6 @@
       <link>https://www.anthropic.com/research/redesigning-source-control</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/redesigning-source-control</guid>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic opens Singapore office and signs MOU with the Government of Singapore</title>
-      <link>https://www.anthropic.com/news/singapore-office-opening</link>
-      <description>Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/singapore-office-opening</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Preparing for the 2026 US midterms</title>
@@ -653,6 +658,12 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Sharing our current approach to aligning Claude</title>
+      <link>https://www.anthropic.com/research/aligning-claude</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
       <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
       <description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
@@ -664,6 +675,13 @@
       <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
       <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
