@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:28:37 +0000</lastBuildDate>
-    <item>
-      <title>NVIDIA's Nemotron 3.5 Decision lands on the open weights Decision Index frontier</title>
-      <link>https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision</link>
-      <guid isPermaLink="true">https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 19:59:47 +0000</lastBuildDate>
     <item>
       <title>Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision Index</title>
       <link>https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview</link>
@@ -61,6 +55,12 @@
       <link>https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5</link>
       <guid isPermaLink="true">https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AA-InboxBench: can a model handle a busy inbox consistently?</title>
+      <link>https://artificialanalysis.ai/articles/aa-inboxbench</link>
+      <guid isPermaLink="true">https://artificialanalysis.ai/articles/aa-inboxbench</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work</title>
