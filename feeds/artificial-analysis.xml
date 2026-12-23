@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:59:47 +0000</lastBuildDate>
-    <item>
-      <title>Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision Index</title>
-      <link>https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview</link>
-      <guid isPermaLink="true">https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 02:51:39 +0000</lastBuildDate>
     <item>
       <title>Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index</title>
       <link>https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index</link>
@@ -79,6 +73,12 @@
       <link>https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</link>
       <guid isPermaLink="true">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluation</title>
+      <link>https://artificialanalysis.ai/articles/vials-aa-v2</link>
+      <guid isPermaLink="true">https://artificialanalysis.ai/articles/vials-aa-v2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
