@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:51:39 +0000</lastBuildDate>
-    <item>
-      <title>Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index</title>
-      <link>https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index</link>
-      <guid isPermaLink="true">https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 23:44:25 +0000</lastBuildDate>
     <item>
       <title>Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China</title>
       <link>https://artificialanalysis.ai/articles/mistral-5-flash-and-nano</link>
@@ -79,6 +73,12 @@
       <link>https://artificialanalysis.ai/articles/vials-aa-v2</link>
       <guid isPermaLink="true">https://artificialanalysis.ai/articles/vials-aa-v2</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons</title>
+      <link>https://artificialanalysis.ai/articles/deeprsi-v1-1</link>
+      <guid isPermaLink="true">https://artificialanalysis.ai/articles/deeprsi-v1-1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
